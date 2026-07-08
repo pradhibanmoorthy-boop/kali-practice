@@ -1,0 +1,2 @@
+# kali-practice
+my ccna
